@@ -378,4 +378,4 @@ Inputention includes two lightweight test artifacts:
 
 ## License
 
-No license has been specified yet. Add one before publishing this repository publicly.
+Original project content is licensed under [MITNC-1.1 (MIT + No Capture)](LICENSE), a source-available license rather than an OSI-approved open-source license.
