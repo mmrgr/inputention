@@ -377,4 +377,4 @@ python C:\Users\mmrgr\.codex\skills\.system\skill-creator\scripts\quick_validate
 
 ## 许可证
 
-当前仓库尚未指定许可证。公开发布前建议补充 LICENSE 文件。
+本项目原创内容采用 [MITNC-1.1（MIT + No Capture）](LICENSE) 源代码许可，不属于 OSI 定义的开源许可。
